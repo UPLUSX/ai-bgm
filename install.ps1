@@ -143,7 +143,7 @@ function Install-SkillCopy([string]$Src, [string]$Dst) {
     if (-not (Test-Path $parent)) { New-Item -ItemType Directory -Force -Path $parent | Out-Null }
     if (Test-Path $Dst) { Remove-Item -Recurse -Force $Dst }
     New-Item -ItemType Directory -Force -Path $Dst | Out-Null
-    foreach ($it in @("SKILL.md", "scripts", "examples", "references")) {
+    foreach ($it in @("SKILL.md", "scripts", "examples", "references", "docs")) {
         $p = Join-Path $Src $it
         if (Test-Path $p) { Copy-Item -Recurse -Force -Path $p -Destination $Dst }
     }

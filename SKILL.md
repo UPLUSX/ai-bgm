@@ -7,7 +7,7 @@ description: "给口播/评测/宣传/叙事视频或游戏制作 BGM 背景音�
 
 **一句话**：写一份 `score.json`（音符 + 拍速 + 预设） → 一条命令 → 得到响度归一化的成品 WAV。全程命令行离线、不需要打开 DAW、不需要手点任何界面。
 
-> 需要本机已装好（`install.ps1` 一键装）。开工先跑 `doctor`；缺失时看 [references/setup.md](references/setup.md)（或仓库 README 的安装一节）。
+> 需要本机已装好（`install.ps1` 一键装）。开工先跑 `doctor`；缺失时看 [references/setup.md](references/setup.md)（精简）或逐项详细的音源下载安装说明 [docs/SOUND_SOURCES.md](docs/SOUND_SOURCES.md)（含每个音源的下载地址/放置位置/校验/FAQ）。
 
 ## 1. 什么时候用
 

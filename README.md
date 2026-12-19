@@ -9,7 +9,7 @@
   <img alt="license" src="https://img.shields.io/badge/license-MIT-green">
 </p>
 
-[English summary](#english-summary) · [安装](#一行安装windows) · [给-agent-用](#给-ai-agent-用) · [示例](#示例与试听)
+[English summary](#english-summary) · [安装](#一行安装windows) · [给-agent-用](#给-ai-agent-用) · [示例](#示例与试听) · **[音源下载安装详解](docs/SOUND_SOURCES.md)**
 
 ---
 
@@ -48,6 +48,7 @@ irm https://raw.githubusercontent.com/UPLUSX/ai-bgm/main/install.ps1 | iex
 
 > 网络：自动读取系统代理（Windows 注册表 `ProxyServer`）或 `HTTPS_PROXY` 环境变量，国内网络 / Clash 用户无需额外设置。
 > 需要 **Python 3.10+**（`python` 在 PATH 上；没有的话请先装 [Python](https://www.python.org/downloads/)）。
+> **每个音源是什么、去哪下、放哪、怎么校验、装不上怎么办 → 逐项详解见 [docs/SOUND_SOURCES.md](docs/SOUND_SOURCES.md)。**
 
 <details>
 <summary>可选项（需先下载 <code>install.ps1</code> 到本地；系统执行策略限制时用 <code>powershell -ExecutionPolicy Bypass -File</code>）</summary>

@@ -1,5 +1,7 @@
 # 安装 / 重装指南（ai-bgm）
 
+> 📖 **更详细的逐项说明（每个音源是什么 / 去哪下载 / 放到哪 / 怎么校验 / 排障 FAQ / 许可）见 [docs/SOUND_SOURCES.md](../docs/SOUND_SOURCES.md)。** 本文是精简版。
+>
 > 本机验证环境：**Windows 11 x64 + Python 3.11**。macOS / Linux 没有实测（见 §4）。
 > 安装后的布局都在 `~/.ai-bgm` 下（可用 `AI_BGM_HOME` 改）。
 
