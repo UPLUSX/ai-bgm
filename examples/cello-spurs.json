@@ -1,0 +1,149 @@
+{
+ "title": "Solo Cello Spurs：72 BPM，低音铺底 + 大提琴旋律（A 小调）",
+ "engine": "decent",
+ "preset": "cello/spurs",
+ "bpm": 72,
+ "duration": 33.17,
+ "loudness": -16,
+ "out": "outputs/bgm/cello-spurs.wav",
+ "notes": [
+  {
+   "pitch": 45,
+   "start": 0.0,
+   "dur": 7.9,
+   "vel": 66
+  },
+  {
+   "pitch": 52,
+   "start": 0.0,
+   "dur": 7.9,
+   "vel": 66
+  },
+  {
+   "pitch": 64,
+   "start": 0.0,
+   "dur": 4.0,
+   "vel": 88
+  },
+  {
+   "pitch": 60,
+   "start": 4.0,
+   "dur": 2.0,
+   "vel": 88
+  },
+  {
+   "pitch": 62,
+   "start": 6.0,
+   "dur": 2.0,
+   "vel": 88
+  },
+  {
+   "pitch": 41,
+   "start": 8.0,
+   "dur": 7.9,
+   "vel": 66
+  },
+  {
+   "pitch": 48,
+   "start": 8.0,
+   "dur": 7.9,
+   "vel": 66
+  },
+  {
+   "pitch": 57,
+   "start": 8.0,
+   "dur": 7.9,
+   "vel": 66
+  },
+  {
+   "pitch": 60,
+   "start": 8.0,
+   "dur": 4.0,
+   "vel": 88
+  },
+  {
+   "pitch": 57,
+   "start": 12.0,
+   "dur": 2.0,
+   "vel": 88
+  },
+  {
+   "pitch": 60,
+   "start": 14.0,
+   "dur": 2.0,
+   "vel": 88
+  },
+  {
+   "pitch": 48,
+   "start": 16.0,
+   "dur": 7.9,
+   "vel": 66
+  },
+  {
+   "pitch": 55,
+   "start": 16.0,
+   "dur": 7.9,
+   "vel": 66
+  },
+  {
+   "pitch": 64,
+   "start": 16.0,
+   "dur": 7.9,
+   "vel": 66
+  },
+  {
+   "pitch": 64,
+   "start": 16.0,
+   "dur": 4.0,
+   "vel": 88
+  },
+  {
+   "pitch": 67,
+   "start": 20.0,
+   "dur": 2.0,
+   "vel": 88
+  },
+  {
+   "pitch": 64,
+   "start": 22.0,
+   "dur": 2.0,
+   "vel": 88
+  },
+  {
+   "pitch": 43,
+   "start": 24.0,
+   "dur": 7.9,
+   "vel": 66
+  },
+  {
+   "pitch": 50,
+   "start": 24.0,
+   "dur": 7.9,
+   "vel": 66
+  },
+  {
+   "pitch": 59,
+   "start": 24.0,
+   "dur": 7.9,
+   "vel": 66
+  },
+  {
+   "pitch": 62,
+   "start": 24.0,
+   "dur": 4.0,
+   "vel": 88
+  },
+  {
+   "pitch": 59,
+   "start": 28.0,
+   "dur": 2.0,
+   "vel": 88
+  },
+  {
+   "pitch": 62,
+   "start": 30.0,
+   "dur": 2.0,
+   "vel": 88
+  }
+ ]
+}

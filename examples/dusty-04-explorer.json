@@ -1,0 +1,173 @@
+{
+ "title": "Dusty Wave 04_Explorer 氛围 pad：80 BPM，2 小节/和弦",
+ "engine": "decent",
+ "preset": "dusty/04-explorer",
+ "bpm": 80,
+ "duration": 31.0,
+ "loudness": -16,
+ "out": "outputs/bgm/dusty-04-explorer.wav",
+ "notes": [
+  {
+   "pitch": 45,
+   "start": 0.0,
+   "dur": 8.3,
+   "vel": 80
+  },
+  {
+   "pitch": 52,
+   "start": 0.0,
+   "dur": 8.3,
+   "vel": 72
+  },
+  {
+   "pitch": 60,
+   "start": 0.0,
+   "dur": 8.3,
+   "vel": 72
+  },
+  {
+   "pitch": 64,
+   "start": 0.0,
+   "dur": 8.3,
+   "vel": 72
+  },
+  {
+   "pitch": 69,
+   "start": 0.0,
+   "dur": 8.3,
+   "vel": 72
+  },
+  {
+   "pitch": 76,
+   "start": 4.0,
+   "dur": 5.5,
+   "vel": 62
+  },
+  {
+   "pitch": 41,
+   "start": 8.0,
+   "dur": 8.3,
+   "vel": 80
+  },
+  {
+   "pitch": 48,
+   "start": 8.0,
+   "dur": 8.3,
+   "vel": 72
+  },
+  {
+   "pitch": 53,
+   "start": 8.0,
+   "dur": 8.3,
+   "vel": 72
+  },
+  {
+   "pitch": 57,
+   "start": 8.0,
+   "dur": 8.3,
+   "vel": 72
+  },
+  {
+   "pitch": 60,
+   "start": 8.0,
+   "dur": 8.3,
+   "vel": 72
+  },
+  {
+   "pitch": 65,
+   "start": 8.0,
+   "dur": 8.3,
+   "vel": 72
+  },
+  {
+   "pitch": 72,
+   "start": 12.0,
+   "dur": 5.5,
+   "vel": 62
+  },
+  {
+   "pitch": 48,
+   "start": 16.0,
+   "dur": 8.3,
+   "vel": 80
+  },
+  {
+   "pitch": 55,
+   "start": 16.0,
+   "dur": 8.3,
+   "vel": 72
+  },
+  {
+   "pitch": 60,
+   "start": 16.0,
+   "dur": 8.3,
+   "vel": 72
+  },
+  {
+   "pitch": 64,
+   "start": 16.0,
+   "dur": 8.3,
+   "vel": 72
+  },
+  {
+   "pitch": 67,
+   "start": 16.0,
+   "dur": 8.3,
+   "vel": 72
+  },
+  {
+   "pitch": 72,
+   "start": 16.0,
+   "dur": 8.3,
+   "vel": 72
+  },
+  {
+   "pitch": 79,
+   "start": 20.0,
+   "dur": 5.5,
+   "vel": 62
+  },
+  {
+   "pitch": 43,
+   "start": 24.0,
+   "dur": 8.3,
+   "vel": 80
+  },
+  {
+   "pitch": 50,
+   "start": 24.0,
+   "dur": 8.3,
+   "vel": 72
+  },
+  {
+   "pitch": 55,
+   "start": 24.0,
+   "dur": 8.3,
+   "vel": 72
+  },
+  {
+   "pitch": 59,
+   "start": 24.0,
+   "dur": 8.3,
+   "vel": 72
+  },
+  {
+   "pitch": 62,
+   "start": 24.0,
+   "dur": 8.3,
+   "vel": 72
+  },
+  {
+   "pitch": 67,
+   "start": 24.0,
+   "dur": 8.3,
+   "vel": 72
+  },
+  {
+   "pitch": 74,
+   "start": 28.0,
+   "dur": 5.5,
+   "vel": 62
+  }
+ ]
+}

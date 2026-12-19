@@ -1,0 +1,10 @@
+# runtime outputs / local assets (never commit)
+outputs/
+.tools/
+packs/
+*.part
+*.raw.wav
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

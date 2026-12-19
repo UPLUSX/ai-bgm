@@ -1,0 +1,179 @@
+{
+ "title": "Soft String Spurs 中提琴弦乐铺底：70 BPM，2 小节/和弦",
+ "engine": "decent",
+ "preset": "softstrings/core",
+ "bpm": 70,
+ "duration": 32.43,
+ "loudness": -16,
+ "out": "outputs/bgm/softstrings-core.wav",
+ "notes": [
+  {
+   "pitch": 45,
+   "start": 0.0,
+   "dur": 7.95,
+   "vel": 78
+  },
+  {
+   "pitch": 52,
+   "start": 0.0,
+   "dur": 7.95,
+   "vel": 70
+  },
+  {
+   "pitch": 57,
+   "start": 0.0,
+   "dur": 7.95,
+   "vel": 70
+  },
+  {
+   "pitch": 60,
+   "start": 0.0,
+   "dur": 7.95,
+   "vel": 70
+  },
+  {
+   "pitch": 64,
+   "start": 0.0,
+   "dur": 7.95,
+   "vel": 70
+  },
+  {
+   "pitch": 69,
+   "start": 0.0,
+   "dur": 7.95,
+   "vel": 70
+  },
+  {
+   "pitch": 81,
+   "start": 4.0,
+   "dur": 3.9,
+   "vel": 52
+  },
+  {
+   "pitch": 41,
+   "start": 8.0,
+   "dur": 7.95,
+   "vel": 78
+  },
+  {
+   "pitch": 48,
+   "start": 8.0,
+   "dur": 7.95,
+   "vel": 70
+  },
+  {
+   "pitch": 53,
+   "start": 8.0,
+   "dur": 7.95,
+   "vel": 70
+  },
+  {
+   "pitch": 57,
+   "start": 8.0,
+   "dur": 7.95,
+   "vel": 70
+  },
+  {
+   "pitch": 60,
+   "start": 8.0,
+   "dur": 7.95,
+   "vel": 70
+  },
+  {
+   "pitch": 65,
+   "start": 8.0,
+   "dur": 7.95,
+   "vel": 70
+  },
+  {
+   "pitch": 77,
+   "start": 12.0,
+   "dur": 3.9,
+   "vel": 52
+  },
+  {
+   "pitch": 48,
+   "start": 16.0,
+   "dur": 7.95,
+   "vel": 78
+  },
+  {
+   "pitch": 55,
+   "start": 16.0,
+   "dur": 7.95,
+   "vel": 70
+  },
+  {
+   "pitch": 60,
+   "start": 16.0,
+   "dur": 7.95,
+   "vel": 70
+  },
+  {
+   "pitch": 64,
+   "start": 16.0,
+   "dur": 7.95,
+   "vel": 70
+  },
+  {
+   "pitch": 67,
+   "start": 16.0,
+   "dur": 7.95,
+   "vel": 70
+  },
+  {
+   "pitch": 72,
+   "start": 16.0,
+   "dur": 7.95,
+   "vel": 70
+  },
+  {
+   "pitch": 84,
+   "start": 20.0,
+   "dur": 3.9,
+   "vel": 52
+  },
+  {
+   "pitch": 43,
+   "start": 24.0,
+   "dur": 7.95,
+   "vel": 78
+  },
+  {
+   "pitch": 50,
+   "start": 24.0,
+   "dur": 7.95,
+   "vel": 70
+  },
+  {
+   "pitch": 55,
+   "start": 24.0,
+   "dur": 7.95,
+   "vel": 70
+  },
+  {
+   "pitch": 59,
+   "start": 24.0,
+   "dur": 7.95,
+   "vel": 70
+  },
+  {
+   "pitch": 62,
+   "start": 24.0,
+   "dur": 7.95,
+   "vel": 70
+  },
+  {
+   "pitch": 67,
+   "start": 24.0,
+   "dur": 7.95,
+   "vel": 70
+  },
+  {
+   "pitch": 79,
+   "start": 28.0,
+   "dur": 3.9,
+   "vel": 52
+  }
+ ]
+}

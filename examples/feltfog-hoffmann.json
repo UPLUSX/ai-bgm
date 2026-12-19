@@ -1,0 +1,491 @@
+{
+ "title": "Felt & Fog 纯毛毡钢琴：86 BPM，8 小节 C–Am–F–G 分解和弦",
+ "engine": "decent",
+ "preset": "feltfog/hoffmann",
+ "bpm": 86,
+ "duration": 27.33,
+ "loudness": -16,
+ "out": "outputs/bgm/feltfog-hoffmann.wav",
+ "notes": [
+  {
+   "pitch": 48,
+   "start": 0.0,
+   "dur": 3.9,
+   "vel": 66
+  },
+  {
+   "pitch": 55,
+   "start": 0.0,
+   "dur": 3.8,
+   "vel": 48
+  },
+  {
+   "pitch": 55,
+   "start": 0.0,
+   "dur": 2.4,
+   "vel": 60
+  },
+  {
+   "pitch": 64,
+   "start": 0.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 67,
+   "start": 1.0,
+   "dur": 2.4,
+   "vel": 58
+  },
+  {
+   "pitch": 71,
+   "start": 1.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 64,
+   "start": 2.0,
+   "dur": 2.4,
+   "vel": 62
+  },
+  {
+   "pitch": 67,
+   "start": 2.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 71,
+   "start": 3.0,
+   "dur": 2.4,
+   "vel": 58
+  },
+  {
+   "pitch": 76,
+   "start": 3.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 45,
+   "start": 4.0,
+   "dur": 3.9,
+   "vel": 66
+  },
+  {
+   "pitch": 52,
+   "start": 4.0,
+   "dur": 3.8,
+   "vel": 48
+  },
+  {
+   "pitch": 52,
+   "start": 4.0,
+   "dur": 2.4,
+   "vel": 60
+  },
+  {
+   "pitch": 60,
+   "start": 4.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 64,
+   "start": 5.0,
+   "dur": 2.4,
+   "vel": 58
+  },
+  {
+   "pitch": 67,
+   "start": 5.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 60,
+   "start": 6.0,
+   "dur": 2.4,
+   "vel": 62
+  },
+  {
+   "pitch": 64,
+   "start": 6.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 67,
+   "start": 7.0,
+   "dur": 2.4,
+   "vel": 58
+  },
+  {
+   "pitch": 72,
+   "start": 7.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 41,
+   "start": 8.0,
+   "dur": 3.9,
+   "vel": 66
+  },
+  {
+   "pitch": 53,
+   "start": 8.0,
+   "dur": 3.8,
+   "vel": 48
+  },
+  {
+   "pitch": 53,
+   "start": 8.0,
+   "dur": 2.4,
+   "vel": 60
+  },
+  {
+   "pitch": 60,
+   "start": 8.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 64,
+   "start": 9.0,
+   "dur": 2.4,
+   "vel": 58
+  },
+  {
+   "pitch": 65,
+   "start": 9.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 60,
+   "start": 10.0,
+   "dur": 2.4,
+   "vel": 62
+  },
+  {
+   "pitch": 64,
+   "start": 10.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 65,
+   "start": 11.0,
+   "dur": 2.4,
+   "vel": 58
+  },
+  {
+   "pitch": 69,
+   "start": 11.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 43,
+   "start": 12.0,
+   "dur": 3.9,
+   "vel": 66
+  },
+  {
+   "pitch": 50,
+   "start": 12.0,
+   "dur": 3.8,
+   "vel": 48
+  },
+  {
+   "pitch": 50,
+   "start": 12.0,
+   "dur": 2.4,
+   "vel": 60
+  },
+  {
+   "pitch": 59,
+   "start": 12.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 62,
+   "start": 13.0,
+   "dur": 2.4,
+   "vel": 58
+  },
+  {
+   "pitch": 64,
+   "start": 13.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 59,
+   "start": 14.0,
+   "dur": 2.4,
+   "vel": 62
+  },
+  {
+   "pitch": 62,
+   "start": 14.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 67,
+   "start": 15.0,
+   "dur": 2.4,
+   "vel": 58
+  },
+  {
+   "pitch": 64,
+   "start": 15.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 48,
+   "start": 16.0,
+   "dur": 3.9,
+   "vel": 66
+  },
+  {
+   "pitch": 55,
+   "start": 16.0,
+   "dur": 3.8,
+   "vel": 48
+  },
+  {
+   "pitch": 55,
+   "start": 16.0,
+   "dur": 2.4,
+   "vel": 60
+  },
+  {
+   "pitch": 64,
+   "start": 16.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 67,
+   "start": 17.0,
+   "dur": 2.4,
+   "vel": 58
+  },
+  {
+   "pitch": 71,
+   "start": 17.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 64,
+   "start": 18.0,
+   "dur": 2.4,
+   "vel": 62
+  },
+  {
+   "pitch": 67,
+   "start": 18.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 71,
+   "start": 19.0,
+   "dur": 2.4,
+   "vel": 58
+  },
+  {
+   "pitch": 76,
+   "start": 19.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 45,
+   "start": 20.0,
+   "dur": 3.9,
+   "vel": 66
+  },
+  {
+   "pitch": 52,
+   "start": 20.0,
+   "dur": 3.8,
+   "vel": 48
+  },
+  {
+   "pitch": 52,
+   "start": 20.0,
+   "dur": 2.4,
+   "vel": 60
+  },
+  {
+   "pitch": 60,
+   "start": 20.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 64,
+   "start": 21.0,
+   "dur": 2.4,
+   "vel": 58
+  },
+  {
+   "pitch": 67,
+   "start": 21.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 60,
+   "start": 22.0,
+   "dur": 2.4,
+   "vel": 62
+  },
+  {
+   "pitch": 64,
+   "start": 22.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 67,
+   "start": 23.0,
+   "dur": 2.4,
+   "vel": 58
+  },
+  {
+   "pitch": 72,
+   "start": 23.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 41,
+   "start": 24.0,
+   "dur": 3.9,
+   "vel": 66
+  },
+  {
+   "pitch": 53,
+   "start": 24.0,
+   "dur": 3.8,
+   "vel": 48
+  },
+  {
+   "pitch": 53,
+   "start": 24.0,
+   "dur": 2.4,
+   "vel": 60
+  },
+  {
+   "pitch": 60,
+   "start": 24.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 64,
+   "start": 25.0,
+   "dur": 2.4,
+   "vel": 58
+  },
+  {
+   "pitch": 65,
+   "start": 25.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 60,
+   "start": 26.0,
+   "dur": 2.4,
+   "vel": 62
+  },
+  {
+   "pitch": 64,
+   "start": 26.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 65,
+   "start": 27.0,
+   "dur": 2.4,
+   "vel": 58
+  },
+  {
+   "pitch": 69,
+   "start": 27.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 43,
+   "start": 28.0,
+   "dur": 3.9,
+   "vel": 66
+  },
+  {
+   "pitch": 50,
+   "start": 28.0,
+   "dur": 3.8,
+   "vel": 48
+  },
+  {
+   "pitch": 50,
+   "start": 28.0,
+   "dur": 2.4,
+   "vel": 60
+  },
+  {
+   "pitch": 59,
+   "start": 28.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 62,
+   "start": 29.0,
+   "dur": 2.4,
+   "vel": 58
+  },
+  {
+   "pitch": 64,
+   "start": 29.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 59,
+   "start": 30.0,
+   "dur": 2.4,
+   "vel": 62
+  },
+  {
+   "pitch": 62,
+   "start": 30.5,
+   "dur": 2.4,
+   "vel": 56
+  },
+  {
+   "pitch": 67,
+   "start": 31.0,
+   "dur": 2.4,
+   "vel": 58
+  },
+  {
+   "pitch": 64,
+   "start": 31.5,
+   "dur": 2.4,
+   "vel": 56
+  }
+ ]
+}
