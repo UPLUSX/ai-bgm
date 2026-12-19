@@ -29,7 +29,9 @@ param(
     [string]$IndexUrl = ""
 )
 
-$ErrorActionPreference = "Stop"
+# NOTE: keep EAP=Continue: PowerShell 5.1 turns any native stderr output (pip, winget, python fetch)
+# into a terminating error when EAP=Stop.  We check $LASTEXITCODE / Test-Path explicitly instead.
+$ErrorActionPreference = "Continue"
 $ProgressPreference = "SilentlyContinue"
 
 if (-not $HomeDir) { $HomeDir = Join-Path $env:USERPROFILE ".ai-bgm" }
