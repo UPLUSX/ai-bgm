@@ -314,7 +314,8 @@ $packJobs = @(
 )
 $packsPresent = Get-ChildItem -Path $PacksDir -Filter *.zip -ErrorAction SilentlyContinue
 foreach ($job in $packJobs) {
-    if (Test-Path $job.Check) { continue }
+    # NOTE: -LiteralPath: preset paths contain "[Free]" which Test-Path would treat as a wildcard
+    if (Test-Path -LiteralPath $job.Check) { continue }
     $z = $null
     if ($packsPresent) { $z = $packsPresent | Where-Object { $_.Name -like $job.Match } | Select-Object -First 1 }
     if (-not $z) { continue }
@@ -332,14 +333,14 @@ foreach ($job in $packJobs) {
         } else {
             Expand-ZipFile $z.FullName $job.Dst | Out-Null
         }
-        if (Test-Path $job.Check) { Say "  pack OK" } else { Say "  WARNING: pack extracted but expected preset not found: " + $job.Check }
+        if (Test-Path -LiteralPath $job.Check) { Say "  pack OK" } else { Say ("  WARNING: pack extracted but expected preset not found: " + $job.Check) }
     } catch {
         Say ("  pack extract failed: " + $_.Exception.Message)
     }
 }
 
 $missingPacks = @()
-foreach ($job in $packJobs) { if (-not (Test-Path $job.Check)) { $missingPacks += $job } }
+foreach ($job in $packJobs) { if (-not (Test-Path -LiteralPath $job.Check)) { $missingPacks += $job } }
 
 # ---------------------------------------------------------------------------
 # 6. Summary + doctor
@@ -355,8 +356,13 @@ if ($missingPacks.Count -gt 0) {
     Say "  3) re-run this installer (or the one-liner) and they will be extracted automatically"
 }
 
-$skillScript = Join-Path $env:USERPROFILE ".agents\skills\ai-bgm\scripts\bgm.py"
-if ((Test-Path $skillScript) -and $py) {
+# Prefer the freshly obtained repo's bgm.py so the doctor check reflects the real tools dir
+# (also when -SkipSkill is used and the installed skill may be older).
+$skillScript = Join-Path $src "scripts\bgm.py"
+if (-not (Test-Path -LiteralPath $skillScript)) {
+    $skillScript = Join-Path $env:USERPROFILE ".agents\skills\ai-bgm\scripts\bgm.py"
+}
+if ((Test-Path -LiteralPath $skillScript) -and $py) {
     $env:PYTHONIOENCODING = "utf-8"
     Say "--- bgm.py doctor ---"
     & python $skillScript doctor
