@@ -364,11 +364,20 @@ if (-not (Test-Path -LiteralPath $skillScript)) {
 }
 if ((Test-Path -LiteralPath $skillScript) -and $py) {
     $env:PYTHONIOENCODING = "utf-8"
+    # make the child doctor inspect the directories this run actually installed into (-HomeDir / -ToolsDir aware)
+    $env:AI_BGM_HOME = $HomeDir
+    $env:AI_BGM_TOOLS = $ToolsDir
     Say "--- bgm.py doctor ---"
     & python $skillScript doctor
+
+    # shown paths: the installed skill (what the agent will call), falling back to the fresh source
+    $shownSkill = Join-Path $env:USERPROFILE ".agents\skills\ai-bgm"
+    if (-not (Test-Path -LiteralPath $shownSkill)) { $shownSkill = $src }
+    $shownScript = Join-Path $shownSkill "scripts\bgm.py"
+    $shownExample = Join-Path $shownSkill "examples\sf2-fluidr3-pop.json"
     Say "--- how to try ---"
     Say ('$env:PYTHONIOENCODING="utf-8"')
-    Say ('python "' + $skillScript + '" render "' + (Join-Path $env:USERPROFILE ".agents\skills\ai-bgm\examples\sf2-fluidr3-pop.json") + '"')
+    Say ('python "' + $shownScript + '" render "' + $shownExample + '"')
     Say "Then ask your AI agent (DSH / Codex / Claude ...):  use the ai-bgm skill to make me a 30s BGM"
 }
 Say "Done."
