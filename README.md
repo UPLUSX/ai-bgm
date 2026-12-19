@@ -50,16 +50,22 @@ irm https://raw.githubusercontent.com/UPLUSX/ai-bgm/main/install.ps1 | iex
 > 需要 **Python 3.10+**（`python` 在 PATH 上；没有的话请先装 [Python](https://www.python.org/downloads/)）。
 
 <details>
-<summary>可选项（需要在本地运行 <code>install.ps1</code> 文件，而不是 irm|iex）</summary>
+<summary>可选项（需先下载 <code>install.ps1</code> 到本地；系统执行策略限制时用 <code>powershell -ExecutionPolicy Bypass -File</code>）</summary>
 
 ```powershell
-.\install.ps1 -WithSSO        # 额外下载 Sonatina 交响 SF2（471MB）
-.\install.ps1 -SkipAssets     # 只更新 skill / 仓库副本
-.\install.ps1 -SkipSkill      # 只装资产，不动 agent skills
-.\install.ps1 -Force          # 已存在也强制重新下载
-.\install.ps1 -HomeDir "D:\ai-bgm"
-.\install.ps1 -IndexUrl "https://pypi.tuna.tsinghua.edu.cn/simple"   # pip 换源
+# 下载脚本到本地（例：用浏览器打开 https://github.com/UPLUSX/ai-bgm/blob/main/install.ps1 另存，或：）
+# Invoke-WebRequest https://raw.githubusercontent.com/UPLUSX/ai-bgm/main/install.ps1 -OutFile install.ps1
+
+powershell -ExecutionPolicy Bypass -File .\install.ps1 -WithSSO        # 额外下载 Sonatina 交响 SF2（471MB）
+powershell -ExecutionPolicy Bypass -File .\install.ps1 -SkipAssets     # 只更新 skill / 仓库副本
+powershell -ExecutionPolicy Bypass -File .\install.ps1 -SkipSkill      # 只装资产，不动 agent skills
+powershell -ExecutionPolicy Bypass -File .\install.ps1 -Force          # 已存在也强制重新下载
+powershell -ExecutionPolicy Bypass -File .\install.ps1 -HomeDir "D:\ai-bgm"
+powershell -ExecutionPolicy Bypass -File .\install.ps1 -IndexUrl "https://pypi.tuna.tsinghua.edu.cn/simple"   # pip 换源
 ```
+
+> `irm ... | iex` 不需要改执行策略（不落盘）；直接 `.\install.ps1` 在某些机器会被 ExecutionPolicy 拦下，所以上面统一用 `-ExecutionPolicy Bypass -File`。
+> 若 `irm` 本身连不上 GitHub（国内网络）：在系统里开启代理，或设 `$env:HTTPS_PROXY`，或先从浏览器下载 `install.ps1` 再运行。
 
 </details>
 

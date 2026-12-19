@@ -27,15 +27,15 @@ irm https://raw.githubusercontent.com/UPLUSX/ai-bgm/main/install.ps1 | iex
 | 7 | 检测并尝试安装 `ffmpeg`（winget；没有也不阻塞：渲染可用，只是跳过响度归一化） | 系统 PATH |
 | 8 | 打印状态；若 `~/.ai-bgm/packs/` 里有 Pianobook zip 会一起解压安装 | `~/.ai-bgm/tools/pianobook/` |
 
-常用参数（不传则用默认值；`irm | iex` 无法传参，需要参数时把脚本存盘运行）：
+常用参数（不传则用默认值；`irm | iex` 无法传参，需要参数时把脚本存盘用 `-File` 运行；执行策略受限时加 `-ExecutionPolicy Bypass`）：
 
 ```powershell
-.\install.ps1 -WithSSO          # 另外下载 Sonatina 交响管弦 SF2（471MB）
-.\install.ps1 -SkipAssets       # 只装/更新 skill，不下载资产
-.\install.ps1 -SkipSkill        # 只安装/下载资产
-.\install.ps1 -Force            # 忽略已存在，强制重新下载
-.\install.ps1 -HomeDir "D:\ai-bgm"   # 改安装根目录
-.\install.ps1 -IndexUrl "https://pypi.tuna.tsinghua.edu.cn/simple"   # pip 换镜像
+powershell -ExecutionPolicy Bypass -File .\install.ps1 -WithSSO          # 另外下载 Sonatina 交响管弦 SF2（471MB）
+powershell -ExecutionPolicy Bypass -File .\install.ps1 -SkipAssets       # 只装/更新 skill，不下载资产
+powershell -ExecutionPolicy Bypass -File .\install.ps1 -SkipSkill        # 只安装/下载资产
+powershell -ExecutionPolicy Bypass -File .\install.ps1 -Force            # 忽略已存在，强制重新下载
+powershell -ExecutionPolicy Bypass -File .\install.ps1 -HomeDir "D:\ai-bgm"   # 改安装根目录
+powershell -ExecutionPolicy Bypass -File .\install.ps1 -IndexUrl "https://pypi.tuna.tsinghua.edu.cn/simple"   # pip 换镜像
 ```
 
 安装完验证：
@@ -87,7 +87,7 @@ Pianobook 的下载需要登录（免费注册），安装脚本无法代下。�
 | Dusty Wave | <https://www.pianobook.co.uk/packs/dusty-wave/> | `Dusty Wave v1.1.1 - Decent Sampler.zip`（38MB，内含 `.dslibrary`，脚本会自动二次解包） |
 
 3. 把这 4 个 zip 放进 `~/.ai-bgm/packs/`（不登录也能下到的话可忽略登录；文件名保持原样最稳）；
-4. 重新运行安装脚本（或只 `.\install.ps1 -SkipSkill`）：它会把 packs 解压到 `~/.ai-bgm/tools/pianobook/...` 对应位置并校验；
+4. 重新运行安装脚本（或只 `powershell -ExecutionPolicy Bypass -File .\install.ps1 -SkipSkill`）：它会把 packs 解压到 `~/.ai-bgm/tools/pianobook/...` 对应位置并校验；
 5. `bgm.py doctor` 应显示 `presets ready: 19 / 19`。
 
 > 没有下载器脚本里"按文件名匹配"的硬要求：如果你自己解压，只要层级对得上即可——
